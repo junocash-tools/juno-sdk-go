@@ -10,7 +10,7 @@ Status: work in progress.
 
 Prereqs:
 
-- Go 1.24+
+- Go 1.26.12+
 - Either:
   - `junocashd` and `junocash-cli` in `PATH` (for local integration/e2e), or
   - Docker (for `*-docker` test targets)
